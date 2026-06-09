@@ -1,0 +1,4 @@
+shift:getbef32
+shift:getbes32
+shift:getbeu16
+shift:getbeu32
